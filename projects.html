@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Project Detail — M. Faisal Al Ihsan Portfolio">
+    <title>Project Detail | M. Faisal Al Ihsan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link href="style.css" rel="stylesheet">
+    <style>
+        /* ── Project Detail Card ── */
+        .project-detail-hero {
+            width: 100%;
+            height: 420px;
+            overflow: hidden;
+            margin-bottom: 48px;
+            position: relative;
+        }
+        .project-detail-hero img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .project-detail-hero .overlay {
+            position: absolute;
+            bottom: 0; left: 0; right: 0;
+            padding: 32px 40px;
+            background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);
+        }
+        .project-detail-hero .overlay .badge-role {
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: rgba(255,255,255,0.65);
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            padding: 5px 14px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        .project-detail-hero .overlay h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(32px, 4vw, 56px);
+            color: #fff;
+            margin: 0;
+            line-height: 1.1;
+        }
+        .detail-body {
+            max-width: 760px;
+        }
+        .detail-body p {
+            font-size: 15px;
+            color: var(--mid);
+            line-height: 1.85;
+            margin-bottom: 28px;
+        }
+        .detail-meta-row {
+            display: flex;
+            gap: 48px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+        .detail-meta-item {}
+        .detail-meta-label {
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--mid);
+            margin-bottom: 6px;
+        }
+        .detail-meta-value {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--black);
+        }
+        .tech-tag-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 48px;
+        }
+        .tech-tag {
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 6px 16px;
+            border: 1px solid var(--light);
+            color: var(--mid);
+            background: var(--bg);
+        }
+        .tech-tag.tech-main {
+            background: var(--black);
+            color: #fff;
+            border-color: var(--black);
+        }
+        .feature-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 48px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .feature-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-size: 14px;
+            color: var(--mid);
+            line-height: 1.6;
+        }
+        .feature-list li i {
+            flex-shrink: 0;
+            margin-top: 3px;
+            color: var(--black);
+            font-size: 14px;
+        }
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--black);
+            border: 1px solid var(--black);
+            padding: 12px 28px;
+            text-decoration: none;
+            transition: background 0.2s, color 0.2s;
+        }
+        .back-btn:hover {
+            background: var(--black);
+            color: #fff;
+        }
+        /* Not found state */
+        .not-found {
+            text-align: center;
+            padding: 80px 0;
+        }
+        .not-found i {
+            font-size: 64px;
+            color: var(--light);
+            margin-bottom: 24px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-photo">
+            <img src="Foto.jpg" alt="Foto Profil M. Faisal Al Ihsan">
+        </div>
+        <div class="sidebar-identity">
+            <p class="sidebar-name">M. Faisal Al Ihsan</p>
+            <p class="sidebar-role">Full-Stack Developer</p>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="index.html#home"    class="sidebar-link">Home</a>
+            <a href="index.html#about"   class="sidebar-link">About</a>
+            <a href="index.html#resume"  class="sidebar-link">Resume</a>
+            <a href="index.html#resume"  class="sidebar-link active">Projects</a>
+            <a href="index.html#contact" class="sidebar-link">Contact</a>
+        </nav>
+        <div class="sidebar-social">
+            <a href="https://github.com"   target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="cv.html" aria-label="Curriculum Vitae"><i class="bi bi-file-person"></i></a>
+        </div>
+    </aside>
+    <main class="main-content">
+        <section class="section" style="min-height: 100vh; background: var(--bg);">
+            <div class="mb-5">
+                <a href="index.html#resume" class="back-btn">
+                    <i class="bi bi-arrow-left"></i> Kembali ke Resume
+                </a>
+            </div>
+            <div id="project-content"></div>
+        </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        /* ── Data semua proyek ── */
+        const projects = {
+            noxadev: {
+                title: "NoxaDev Platform",
+                role: "Full-Stack Developer",
+                category: "Website Service Platform",
+                image: "assets/noxadev/image.png",
+                imageAlt: "NoxaDev Platform",
+                description: `
+                    NoxaDev adalah platform layanan website komprehensif yang dirancang untuk membantu bisnis dan individu memiliki kehadiran digital yang kuat.
+                    Platform ini dibangun dengan pendekatan <strong>full-stack modern</strong> menggunakan Next.js dan Supabase, memungkinkan pengalaman pengguna yang cepat dan responsif.
+                `,
+                description2: `
+                    Fitur unggulan termasuk admin dashboard kaya fitur dengan performance analytics, sistem manajemen konten blog, template website yang dapat dikustomisasi, serta tools manajemen pernikahan (wedding management).
+                    Data pelanggan dan program afiliasi juga terintegrasi langsung dalam satu platform terpadu.
+                `,
+                tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Vercel"],
+                techMain: "Next.js",
+                features: [
+                    "Admin dashboard dengan performance analytics real-time",
+                    "Sistem manajemen konten blog yang intuitif",
+                    "Template website yang dapat dikustomisasi sesuai kebutuhan klien",
+                    "Wedding management tools terintegrasi",
+                    "Manajemen data pelanggan dan program afiliasi",
+                    "Deployment otomatis via Vercel dengan CI/CD pipeline"
+                ]
+            },
+            "gudang-management": {
+                title: "Gudang Management System",
+                role: "Full-Stack Developer",
+                category: "Warehouse / ERP System",
+                image: "assets/gudang-app/image.png",
+                imageAlt: "Gudang Management System",
+                description: `
+                    Sistem manajemen gudang yang dibangun khusus untuk kebutuhan komoditas pertanian.
+                    Proyek ini dikerjakan pada Januari – April 2024, dirancang untuk mengoptimalkan efisiensi stok dan meminimalkan kerugian akibat kerusakan komoditas.
+                `,
+                description2: `
+                    Implementasi metode <strong>FIFO (First-In-First-Out)</strong> memastikan komoditas yang masuk lebih awal akan keluar lebih dahulu, menjaga kesegaran produk pertanian.
+                    Backend dibangun dengan Go untuk performa tinggi, sementara dashboard React menyajikan data inventaris secara interaktif dan real-time.
+                `,
+                tech: ["Go (Golang)", "React", "PostgreSQL", "FIFO Algorithm"],
+                techMain: "Go (Golang)",
+                screenshots: [
+                    "assets/gudang-app/image.png",
+                    "assets/gudang-app/image copy.png",
+                    "assets/gudang-app/image copy 2.png"
+                ],
+                features: [
+                    "Implementasi algoritma FIFO untuk manajemen stok komoditas",
+                    "Dashboard analitik inventaris real-time berbasis React",
+                    "Backend berperforma tinggi dengan Go",
+                    "Laporan stok masuk/keluar otomatis",
+                    "Notifikasi stok mendekati batas minimum",
+                    "Sistem pelaporan akurat untuk audit inventaris"
+                ]
+            },
+            bimbel: {
+                title: "Bimbel Kidzs",
+                role: "Full-Stack Developer",
+                category: "Educational Platform & CMS",
+                image: "assets/Bimbel/image.png",
+                imageAlt: "Bimbel Kidzs Landing Page",
+                description: `
+                    Bimbel Kidzs is an interactive and modern educational platform designed for children's tutoring services. The website features a vibrant, playful UI that appeals to both parents and kids, built utilizing Next.js and Tailwind CSS for exceptional performance and animations.
+                `,
+                description2: `
+                    A core highlight of this project is its custom-built <strong>Admin Dashboard</strong>. It empowers administrators to dynamically update website text without altering the design, manage news/blog posts, and monitor website performance metrics—all backed by a robust PostgreSQL database.
+                `,
+                tech: ["Next.js", "Tailwind CSS", "PostgreSQL", "CMS Architecture"],
+                techMain: "Next.js",
+                screenshots: [
+                    "assets/Bimbel/image.png",
+                    "assets/Bimbel/image copy.png",
+                    "assets/Bimbel/image copy 2.png"
+                ],
+                features: [
+                    "Vibrant, child-friendly UI with smooth animations",
+                    "Custom Content Management System (CMS) for dynamic text updates",
+                    "News & Blog management module for announcements",
+                    "Website performance analytics dashboard",
+                    "Responsive design optimized for all devices",
+                    "Secure admin authentication and data management"
+                ]
+            },
+            "ritel-app": {
+                title: "Ritel-App",
+                role: "Full-Stack Developer",
+                category: "Hybrid Retail Management System",
+                image: "assets/ritel-app/image.png",
+                imageAlt: "Ritel-App Dashboard",
+                description: `
+                    Ritel-App is a comprehensive <strong>hybrid</strong> retail management system built for fresh produce businesses. Designed to support both offline & online operations simultaneously.
+                    The platform features a complete product catalog with SKU management, inventory tracking, and pricing configuration.
+                `,
+                description2: `
+                    Built with Next.js and Tailwind CSS for a responsive UI, and Wails (Go) for robust desktop backend logic.
+                    The system ensures data synchronization to PostgreSQL and SQLite, maintaining accurate inventory and efficient daily transactions even during internet outages.
+                `,
+                tech: ["Next.js", "Wails (Go)", "Tailwind CSS", "PostgreSQL", "SQLite"],
+                techMain: "Next.js & Wails",
+                screenshots: [
+                    "assets/ritel-app/image.png",
+                    "assets/ritel-app/image copy.png",
+                    "assets/ritel-app/image copy 2.png"
+                ],
+                features: [
+                    "Hybrid operation mode: offline & online with auto-synchronization",
+                    "Product catalog with SKU, category, and pricing management",
+                    "Responsive Point of Sale (POS) interface",
+                    "Real-time inventory tracking with minimum stock alerts",
+                    "Warehouse (Gudang) module for stock operations",
+                    "Local data storage for secure offline-first operations"
+                ]
+            }
+        };
+        /* ── Baca ID dari URL hash (kompatibel file://) ── */
+        const projectId = window.location.hash.replace('#', '') || '';
+        const project = projects[projectId];
+        const container = document.getElementById('project-content');
+        if (!project) {
+            /* Jika ID tidak ditemukan, tampilkan semua proyek sebagai daftar */
+            let listHTML = `
+                <div class="section-label" style="margin-bottom:8px;">03 — Work</div>
+                <h1 class="section-heading" style="margin-bottom:48px;">All Projects</h1>
+                <div class="row g-4">
+            `;
+            Object.entries(projects).forEach(([id, p]) => {
+                listHTML += `
+                    <div class="col-md-6">
+                        <div onclick="window.location.href='projects.html#${id}'"
+                             style="border:1px solid var(--light);cursor:pointer;transition:box-shadow 0.2s;"
+                             onmouseover="this.style.boxShadow='0 8px 24px rgba(0,0,0,0.07)'"
+                             onmouseout="this.style.boxShadow='none'">
+                            <div style="height:200px;overflow:hidden;">
+                                <img src="${p.image}" alt="${p.imageAlt}" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;"
+                                     onmouseover="this.style.transform='scale(1.05)'"
+                                     onmouseout="this.style.transform='scale(1)'">
+                            </div>
+                            <div style="padding:24px;">
+                                <p style="font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin-bottom:8px;">${p.category}</p>
+                                <h3 style="font-family:'DM Serif Display',serif;font-size:20px;color:var(--black);margin-bottom:0;">${p.title}</h3>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+            listHTML += `</div>`;
+            container.innerHTML = listHTML;
+        } else {
+            /* Render halaman detail proyek */
+            const techTagsHTML = project.tech.map(t =>
+                `<span class="tech-tag ${t === project.techMain ? 'tech-main' : ''}">${t}</span>`
+            ).join('');
+            const featuresHTML = project.features.map(f =>
+                `<li><i class="bi bi-check2-circle"></i><span>${f}</span></li>`
+            ).join('');
+            /* Update title halaman */
+            document.title = `${project.title} | M. Faisal Al Ihsan`;
+            container.innerHTML = `
+                <div class="project-detail-hero">
+                    <img src="${project.image}" alt="${project.imageAlt}">
+                    <div class="overlay">
+                        <span class="badge-role">${project.category}</span>
+                        <h1>${project.title}</h1>
+                    </div>
+                </div>
+                <div class="detail-meta-row">
+                    <div class="detail-meta-item">
+                        <p class="detail-meta-label">Peran</p>
+                        <p class="detail-meta-value">${project.role}</p>
+                    </div>
+                    <div class="detail-meta-item">
+                        <p class="detail-meta-label">Teknologi Utama</p>
+                        <p class="detail-meta-value">${project.techMain}</p>
+                    </div>
+                    <div class="detail-meta-item">
+                        <p class="detail-meta-label">Kategori</p>
+                        <p class="detail-meta-value">${project.category}</p>
+                    </div>
+                </div>
+                <div class="detail-body">
+                    <p>${project.description}</p>
+                    <p>${project.description2}</p>
+                    <h3 class="sub-heading">Teknologi yang Digunakan</h3>
+                    <div class="tech-tag-row">
+                        ${techTagsHTML}
+                    </div>
+                    <h3 class="sub-heading">Fitur Utama</h3>
+                    <ul class="feature-list">
+                        ${featuresHTML}
+                    </ul>
+                    <a href="index.html#resume" class="back-btn">
+                        <i class="bi bi-arrow-left"></i> Kembali ke Resume
+                    </a>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>
